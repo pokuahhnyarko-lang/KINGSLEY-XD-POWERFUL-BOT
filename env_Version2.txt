@@ -1,0 +1,8 @@
+# WhatsApp Bot Configuration
+PHONE_NUMBER=your_phone_number_here
+COMMAND_PREFIX=.
+LOG_LEVEL=info
+PORT=3000
+
+# Optional API Keys
+QUOTE_API=https://api.quotable.io
